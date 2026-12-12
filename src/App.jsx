@@ -1,3 +1,5 @@
+import { useEffect } from "react";
+
 import About from "./components/About";
 import Contact from "./components/Contact";
 import ProjectList from "./components/ProjectList";
@@ -14,6 +16,24 @@ import {
 const currentYear = new Date().getFullYear();
 
 export default function App() {
+  // Keep the browser tab (favicon + title) driven by portfolioData.js,
+  // so changing profile.name / profile.avatarUrl there is enough.
+  useEffect(() => {
+    document.title = `${profile.name} — Portfolio`;
+
+    if (!profile.avatarUrl) return;
+
+    let link = document.querySelector('link[rel="icon"]');
+    if (!link) {
+      link = document.createElement("link");
+      link.rel = "icon";
+      document.head.appendChild(link);
+    }
+    link.href = profile.avatarUrl;
+    // GitHub avatars are raster images, not SVG — let the browser infer.
+    link.removeAttribute("type");
+  }, []);
+
   return (
     <div className="mx-auto w-full max-w-6xl lg:grid lg:grid-cols-[minmax(300px,380px)_minmax(0,1fr)]">
       <Sidebar profile={profile} sections={sections} socials={socials} />
