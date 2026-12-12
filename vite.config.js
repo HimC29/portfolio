@@ -6,6 +6,6 @@ import { defineConfig } from 'vite'
 export default defineConfig({
   // Hosted at the root of HimC29.github.io (and later a custom domain),
   // so assets are served from '/', not a repository subpath.
-  base: '/',
+  base: '/portfolio/',
   plugins: [react(), tailwindcss()],
 })
