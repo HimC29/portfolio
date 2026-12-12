@@ -23,7 +23,7 @@ export const profile = {
   avatarUrl: null,
   avatarAlt: "Him C.",
   faviconUrl: "./favicon.svg",
-  email: "himc.29z@gmail.com",
+  email: "hello@himc29.dev",
   bio: [
     "I'm a self-taught, project-driven programmer from Malaysia, daily driving Arch Linux.",
     "Most of my projects start as experiments and slowly turn into something more complete than I originally planned — from ESP32 devices and firmware mods to full-stack web apps.",

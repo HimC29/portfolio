@@ -29,7 +29,7 @@ Most of my projects start as experiments and slowly turn into something more com
 ## Contact
 
 - [GitHub](https://github.com/HimC29)
-- [Email](mailto:himc.29z@gmail.com)
+- [Email](mailto:hello@himc29.dev)
 - [MakerWorld](https://makerworld.com/en/@himc29)
 
 ## About this site
