@@ -16,12 +16,14 @@ import {
 const currentYear = new Date().getFullYear();
 
 export default function App() {
-  // Keep the browser tab (favicon + title) driven by portfolioData.js,
-  // so changing profile.name / profile.avatarUrl there is enough.
+  // Keep the browser tab (favicon + title) driven by portfolioData.js.
+  // The favicon uses profile.avatarUrl when set, and falls back to
+  // profile.faviconUrl (e.g. "./favicon.svg") when avatarUrl is null.
   useEffect(() => {
     document.title = `${profile.name} — Portfolio`;
 
-    if (!profile.avatarUrl) return;
+    const faviconHref = profile.avatarUrl ?? profile.faviconUrl;
+    if (!faviconHref) return;
 
     let link = document.querySelector('link[rel="icon"]');
     if (!link) {
@@ -29,9 +31,13 @@ export default function App() {
       link.rel = "icon";
       document.head.appendChild(link);
     }
-    link.href = profile.avatarUrl;
-    // GitHub avatars are raster images, not SVG — let the browser infer.
-    link.removeAttribute("type");
+    link.href = faviconHref;
+    if (faviconHref.endsWith(".svg")) {
+      link.type = "image/svg+xml";
+    } else {
+      // Raster avatars (e.g. GitHub) are not SVG — let the browser infer.
+      link.removeAttribute("type");
+    }
   }, []);
 
   return (

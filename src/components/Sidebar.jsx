@@ -14,7 +14,11 @@ export default function Sidebar({ profile, sections, socials }) {
           />
         ) : null}
 
-        <h1 className="mt-6 text-4xl font-semibold tracking-tight text-stone-50">
+        <h1
+          className={`${
+            profile.avatarUrl ? "mt-6 " : ""
+          }text-4xl font-semibold tracking-tight text-stone-50`}
+        >
           {profile.name}
         </h1>
 

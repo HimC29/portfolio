@@ -17,8 +17,11 @@ export const profile = {
   role: "Full-stack web developer · Python & Node.js · Embedded systems (ESP32, Arduino) · 3D printing & CAD",
   location: "Malaysia",
   status: "Working from home",
-  avatarUrl: "https://avatars.githubusercontent.com/u/249951212?v=4",
+  // Set to an image URL to show the sidebar avatar; when null, no avatar
+  // is rendered and the tab favicon falls back to `faviconUrl` below.
+  avatarUrl: null,
   avatarAlt: "Him C.",
+  faviconUrl: "./favicon.svg",
   email: "himc.29z@gmail.com",
   bio: [
     "I'm a self-taught, project-driven programmer from Malaysia daily driving Arch, focused on Python, web development (full-stack with databases), Arduino, and more.",
