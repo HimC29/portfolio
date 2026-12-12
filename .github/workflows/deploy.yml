@@ -1,6 +1,13 @@
 # Build and deploy this Vite + React app to GitHub Pages.
 # Hosted at https://himc29.github.io/ (root path, so Vite `base: '/'`).
 # In the repository settings, set Pages > Source to "GitHub Actions".
+#
+# Build and deploy are deliberately separate jobs: with upload and deploy
+# back-to-back in one job, deploy-pages looks for the "github-pages"
+# artifact ~0.3s after it was finalized and can fail with
+# 'No artifacts named "github-pages" were found' before the artifact
+# service lists it (actions/deploy-pages#451). Waiting for a fresh
+# runner in the deploy job gives it time to appear.
 name: Deploy to GitHub Pages
 
 on:
@@ -12,23 +19,21 @@ permissions:
   contents: read
   pages: write
   id-token: write
+  actions: read
 
 concurrency:
   group: "pages"
   cancel-in-progress: false
 
 jobs:
-  deploy:
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+  build:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
       - name: Set up Node
-        uses: actions/setup-node@v4
+        uses: actions/setup-node@v7
         with:
           node-version: 22
           cache: "npm"
@@ -40,13 +45,24 @@ jobs:
         run: npm run build
 
       - name: Configure Pages
-        uses: actions/configure-pages@v5
+        uses: actions/configure-pages@v6
 
       - name: Upload artifact
-        uses: actions/upload-pages-artifact@v3
+        uses: actions/upload-pages-artifact@v5
         with:
           path: "./dist"
 
+  deploy:
+    needs: build
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    permissions:
+      pages: write
+      id-token: write
+      actions: read
+    runs-on: ubuntu-latest
+    steps:
       - name: Deploy to GitHub Pages
         id: deployment
-        uses: actions/deploy-pages@v4
+        uses: actions/deploy-pages@v5
