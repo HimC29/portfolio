@@ -39,7 +39,7 @@ export const sections = [
 
 export const socials = [
   { id: "github", label: "GitHub", href: "https://github.com/HimC29" },
-  { id: "email", label: "Email", href: "mailto:himc.29z@gmail.com" },
+  { id: "email", label: "Email", href: "mailto:hello@himc29.dev" },
   { id: "makerworld", label: "MakerWorld", href: "https://makerworld.com/en/@himc29" },
 ];
 
