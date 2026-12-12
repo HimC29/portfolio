@@ -6,7 +6,7 @@ export default function ProjectCard({ project }) {
           src={project.image}
           alt={project.imageAlt ?? ""}
           loading="lazy"
-          className="mb-6 aspect-[16/9] w-full rounded-lg border border-stone-800 object-cover"
+          className="mb-6 aspect-[16/9] w-full rounded-lg border border-stone-800 object-cover object-top"
         />
       ) : null}
 
