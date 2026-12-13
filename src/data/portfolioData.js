@@ -73,7 +73,7 @@ export const projects = [
     title: "url@himc29",
     description:
       "A full-stack URL shortener (Flask + React + SQLite) with random 6-character links, destination preview, 30-day expiry, and rate-limiting + captcha abuse protection.",
-    tags: ["Express", "MongoDB", "Node.js", "JavaScript"],
+    tags: ["Flask", "SQLite", "Python", "React"],
     language: "JavaScript",
     url: "https://github.com/HimC29/url-at-himc29",
     demoUrl: "https://url.himc29.dev/",
