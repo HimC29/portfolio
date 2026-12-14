@@ -89,7 +89,7 @@ export const projects = [
     language: "JavaScript",
     url: "https://github.com/HimC29/Shell-Motorsports-Collection-Web-Controller",
     demoUrl:
-      "https://himc29.github.io/Shell-Motorsports-Collection-Web-Controller/",
+      "https://shellrc.himc29.dev/",
     image: null,
     imageAlt: "Shell Motorsports Collection web controller",
   },
