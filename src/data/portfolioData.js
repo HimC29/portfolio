@@ -123,7 +123,7 @@ export const skillGroups = [
   {
     id: "web",
     label: "Web",
-    items: ["JavaScript", "React", "React Native & Expo", "Node.js", "Express", "MongoDB", "HTML & CSS", "Flask", "Web Bluetooth"],
+    items: ["JavaScript", "React", "React Native & Expo", "Node.js", "Express", "MongoDB", "SQLite", "HTML & CSS", "Flask", "Web Bluetooth"],
   },
   {
     id: "python",
