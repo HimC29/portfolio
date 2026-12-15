@@ -106,6 +106,18 @@ export const projects = [
     imageAlt: "IronOS Bad Apple video player on a soldering iron",
   },
   {
+    id: "async-bit-matrix",
+    title: "AsyncBitMatrix",
+    description:
+      "A lightweight, non-blocking C++ Arduino library for scanning keypad matrices — it returns a raw uint16_t bitmask (up to 16 keys, multi-key rollover included) and leaves debouncing and edge detection to the developer.",
+    tags: ["C++", "Arduino", "Library", "Bitmask"],
+    language: "C++",
+    url: "https://github.com/HimC29/AsyncBitMatrix",
+    demoUrl: null,
+    image: null,
+    imageAlt: "AsyncBitMatrix Arduino keypad scanning library",
+  },
+  {
     id: "camera-to-ascii-color",
     title: "Camera to ASCII Color",
     description:
