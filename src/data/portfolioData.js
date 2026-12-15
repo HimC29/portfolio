@@ -118,6 +118,18 @@ export const projects = [
     imageAlt: "AsyncBitMatrix Arduino keypad scanning library",
   },
   {
+    id: "arduino-acoustic-levitator",
+    title: "Arduino Acoustic Levitator",
+    description:
+      "An acoustic levitation system that suspends styrofoam beads in mid-air using a 40 kHz standing wave between opposing ultrasonic transducers — driven by an Arduino + DRV8833, with a custom 3D-printed alignment fixture.",
+    tags: ["Arduino", "C++", "Ultrasonics", "3D printing"],
+    language: "C++",
+    url: "https://github.com/HimC29/arduino-acoustic-levitator",
+    demoUrl: null,
+    image: null,
+    imageAlt: "Arduino acoustic levitator suspending a bead in a standing wave",
+  },
+  {
     id: "camera-to-ascii-color",
     title: "Camera to ASCII Color",
     description:
