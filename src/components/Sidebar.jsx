@@ -2,7 +2,7 @@ import SocialLinks from "./SocialLinks";
 
 export default function Sidebar({ profile, sections, socials }) {
   return (
-    <header className="border-b border-stone-800 px-6 py-10 sm:px-10 lg:sticky lg:top-0 lg:flex lg:h-screen lg:flex-col lg:border-b-0 lg:border-r lg:px-10 lg:py-14 xl:px-12">
+    <header className="border-b border-stone-800 px-6 py-10 sm:px-10 lg:sticky lg:top-0 lg:flex lg:h-svh lg:flex-col lg:overflow-y-auto lg:border-b-0 lg:border-r lg:px-10 lg:py-14 xl:px-12">
       <div>
         {profile.avatarUrl ? (
           <img
