@@ -18,7 +18,9 @@ const currentYear = new Date().getFullYear();
 export default function App() {
   // Keep the browser tab (favicon + title) driven by portfolioData.js.
   // The favicon uses profile.avatarUrl when set, and falls back to
-  // profile.faviconUrl (e.g. "./favicon.svg") when avatarUrl is null.
+  // profile.faviconUrl (e.g. "./favicon.png") when avatarUrl is null.
+  // The PNG default is also declared statically in index.html so
+  // Google Search can use it without running JavaScript.
   useEffect(() => {
     document.title = `${profile.name} — Portfolio`;
 
@@ -34,6 +36,10 @@ export default function App() {
     link.href = faviconHref;
     if (faviconHref.endsWith(".svg")) {
       link.type = "image/svg+xml";
+    } else if (faviconHref.endsWith(".png")) {
+      link.type = "image/png";
+    } else if (faviconHref.endsWith(".ico")) {
+      link.type = "image/x-icon";
     } else {
       // Raster avatars (e.g. GitHub) are not SVG — let the browser infer.
       link.removeAttribute("type");

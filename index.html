@@ -2,7 +2,13 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <!-- Favicon is set dynamically in src/App.jsx from profile.avatarUrl, falling back to profile.faviconUrl -->
+    <!-- Default favicon: PNG generated from favicon.svg (source asset in
+         public/) with `rsvg-convert -w 192 -h 192`. Declared statically here
+         because Google Search requires a raster favicon in the homepage head
+         and does not support SVG for search results. src/App.jsx only
+         overrides this when profile.avatarUrl is set. -->
+    <link rel="icon" type="image/png" sizes="192x192" href="/favicon.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta
       name="description"

@@ -22,7 +22,9 @@ export const profile = {
   // is rendered and the tab favicon falls back to `faviconUrl` below.
   avatarUrl: null,
   avatarAlt: "Him C.",
-  faviconUrl: "./favicon.svg",
+  // Raster PNG generated from public/favicon.svg; also declared statically
+  // in index.html, which is what Google Search reads for the site icon.
+  faviconUrl: "./favicon.png",
   email: "hello@himc29.dev",
   bio: [
     "I'm a self-taught, project-driven programmer from Malaysia, daily driving Arch Linux.",
