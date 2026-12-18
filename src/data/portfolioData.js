@@ -71,6 +71,18 @@ export const projects = [
     imageAlt: "ApexTracker app home screen",
   },
   {
+    id: "whosebio",
+    title: "WhoseBio",
+    description:
+      "A daily TikTok bio guessing game: one bio a day, five guesses, and every miss uncovers another hint about the creator.",
+    tags: ["Flask", "SQLite", "Python", "JavaScript", "HTML/CSS"],
+    language: "Python",
+    url: "https://github.com/HimC29/WhoseBio",
+    demoUrl: "https://whosebio.himc29.dev/",
+    image: null,
+    imageAlt: "WhoseBio daily TikTok bio guessing game",
+  },
+  {
     id: "url-at-himc29",
     title: "url@himc29",
     description:
